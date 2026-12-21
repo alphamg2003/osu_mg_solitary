@@ -93,6 +93,8 @@ Characters for project:
 
 - Season 2 feedback: [Light_Palette](https://osu.ppy.sh/users/30800310)
 
+- If you have an osu! account and want to set sail with me, [go here
+](https://osu.ppy.sh/teams/58605)
 Sub-project: [VTuber Alpha Mg](https://github.com/alphamg2003/Alpha_Mg_VTuber)
 
 #                                  Important 
