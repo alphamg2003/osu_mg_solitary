@@ -28,7 +28,7 @@ Branch status: Season 3 - Chapter 6 - 100% Done!
 
 Inspiration: [HeavenTravel](https://play.google.com/store/apps/details?id=com.heaventravel), and [xi - Ascension to Heaven](https://osu.ppy.sh/beatmapsets/368060#fruits/807074)
 
-- If you have an osu! account and wanna set sail with me, [go here](https://osu.ppy.sh/teams/42565)
+- If you have an osu! account and wanna set sail with me, [go here](https://osu.ppy.sh/teams/58605)
 
 Sub-project: [VTuber Alpha Mg](https://github.com/alphamg2003/Alpha_Mg_VTuber)
 
