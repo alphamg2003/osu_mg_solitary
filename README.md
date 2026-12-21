@@ -28,7 +28,7 @@ Branch status: Season 3 - Chapter 3 - 100% Done!
 
 - Extra helpers: Siyul (Psych2Go), Vivi (Mystic Forest), [skinship community](https://discord.gg/skinship-591469672747106304), [TETR.IO server](https://discord.com/invite/tetrio) and [Psych2Go server](https://discord.gg/EsWEvrJ)
 
-- If you have an osu! account and wanna set sail with me, [go here](https://osu.ppy.sh/teams/42565)
+- If you have an osu! account and wanna set sail with me, [go here](https://osu.ppy.sh/teams/58605)
 
 Sub-project: [VTuber Alpha Mg](https://github.com/alphamg2003/Alpha_Mg_VTuber)
 
