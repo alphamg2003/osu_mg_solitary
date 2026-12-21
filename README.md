@@ -30,7 +30,7 @@ Current status: Season 2 - v.6.0.1 is ready!!
 
 - Credits: [skinship](https://skinship.xyz/) (for aiding me through the project), [TETR.IO](https://tetr.io/) (for allowing me to use some sound effects)
 
-- If you have an osu! account and wanna set sail with me, I'll create a team for you to hop in later
+- If you have an osu! account and wanna set sail with me, [go here](https://osu.ppy.sh/teams/58605)
 
 Sub-project: [VTuber Alpha Mg](https://github.com/alphamg2003/Alpha_Mg_VTuber)
 
