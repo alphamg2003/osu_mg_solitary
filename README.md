@@ -26,7 +26,7 @@ Branch status: Season 3 - Chapter 5 - 100% Done!
 
 - Supporters: [LOVIVES](https://www.youtube.com/@LOVIVES), [TETR.IO Community](https://discord.com/invite/tetrio) and [Psi World](https://discord.gg/EsWEvrJ)
 
-- If you have an osu! account and wanna set sail with me, [go here](https://osu.ppy.sh/teams/42565)
+- If you have an osu! account and wanna set sail with me, [go here](https://osu.ppy.sh/teams/58605)
 
 Sub-project: [VTuber Alpha Mg](https://github.com/alphamg2003/Alpha_Mg_VTuber)
 
