@@ -30,7 +30,7 @@ Branch status: Season 3 - Chapter 1 - 100% Done!
 
 - Extra helpers: Vivi (Mystic Forest), JP (CHAOZ SERVER), Shahar (Mystic Forest), JJAnimations857, Miho (Lunitown), Raine/Blehhgv .☆ (Lunitown)
 
-- If you have an osu! account and wanna set sail with me, I'll create a team for you to hop in later
+- If you have an osu! account and wanna set sail with me, [go here](https://osu.ppy.sh/teams/58605)
 
 Sub-project: [VTuber Alpha Mg](https://github.com/alphamg2003/Alpha_Mg_VTuber)
 
