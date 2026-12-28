@@ -6,6 +6,8 @@ You may want to jump to [skin preview](#-media-latest-version-)
 
 **Required dependency for this project: [osu! stable](https://osu.ppy.sh/home/download) (or [osu! lazer](https://github.com/ppy/osu))**
 
+**Required application for contribution: [Gacha Club](https://lunime.itch.io/gacha-club)**
+
 Current status: Season 3: All done | Working on Community Version
 
 [Stability Status]: As of now, the project is stable.
