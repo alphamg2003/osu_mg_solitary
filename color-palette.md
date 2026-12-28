@@ -1,12 +1,12 @@
 # All Character Main Palette
 
 - Alpha Mg, Ouritsu Maguneshiumu: $\color{#3b5d51}{\text{3b5d51}}$
-- Royal Mg: $\color{#3cff99}{\text{#3cff99}}$
-- Hirawa Amnesia: $\color{#7b7b7b}{\text{#7b7b7b}}$/$\color{$7a7a7a}{\text{$7a7a7a}}
-- Beta Mg: $\color{$#68558b}{\text{$#68558b}}/$\color{#68568c}{\text{#68568c}}$/$\color{#1b003b}{\text{#1b003b}}$
-- Mikan Amane: $\color{#ffaa80}{\text{#ffaa80}}$/$\color{#ff862e}{\text{#ff862e}}$/$\color{#ffd9c2}{\text{#ffd9c2}}$
-- Himuro Akita: $\color{#00566b}{\text{#00566b}}$/$\color{#0089aa}{\text{#0089aa}}$
-- Tabi Karushiumu: $\color{#ffef59}{\text{#ffef59}}$/$\color{#fffc02}{\text{#fffc02}}$/$\color{#fff7c2}{\text{#fff7c2}}$
+- Royal Mg: $\color{#3cff99}{\text{3cff99}}$
+- Hirawa Amnesia: $\color{#7b7b7b}{\text{7b7b7b}}$ / $\color{#7a7a7a}{\text{7a7a7a}}$
+- Beta Mg: $\color{#68558b}{\text{68558b}}$ / $\color{#68568c}{\text{68568c}}$ / $\color{#1b003b}{\text{1b003b}}$
+- Mikan Amane: $\color{#ffaa80}{\text{ffaa80}}$ / $\color{#ff862e}{\text{ff862e}}$ / $\color{#ffd9c2}{\text{ffd9c2}}$
+- Himuro Akita: $\color{#00566b}{\text{00566b}}$ / $\color{#0089aa}{\text{0089aa}}$
+- Tabi Karushiumu: $\color{#ffef59}{\text{ffef59}}$ / $\color{#fffc02}{\text{fffc02}}$ / $\color{#fff7c2}{\text{fff7c2}}$
 
 # Extra color palette
 
