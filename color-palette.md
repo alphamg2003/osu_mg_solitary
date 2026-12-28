@@ -1,6 +1,6 @@
 # All Character Main Palette
 
-- Alpha Mg, Ouritsu Maguneshiumu: $\color{3b5d51}{\text{#3b5d51}}$
+- Alpha Mg, Ouritsu Maguneshiumu: $\color{#3b5d51}{\text{3b5d51}}$
 - Royal Mg: $\color{#3cff99}{\text{#3cff99}}$
 - Hirawa Amnesia: $\color{#7b7b7b}{\text{#7b7b7b}}$/$\color{$7a7a7a}{\text{$7a7a7a}}
 - Beta Mg: $\color{$#68558b}{\text{$#68558b}}/$\color{#68568c}{\text{#68568c}}$/$\color{#1b003b}{\text{#1b003b}}$
