@@ -6,7 +6,7 @@ You may want to jump to [skin preview](#-media-latest-version-)
 
 **Required dependency for this project: [osu! stable](https://osu.ppy.sh/home/download) (or [osu! lazer](https://github.com/ppy/osu))**
 
-Current status: Season 3 - Chapter 1 -> 4: All done | Working on Chapter 5 -> 8 and Community Version
+Current status: Season 3: All done | Working on Community Version
 
 [Stability Status]: As of now, the project is stable.
 
