@@ -1,0 +1,29 @@
+{
+  "Version": 1,
+  "DrawableInfo": {
+    "global": [
+      {
+        "Type": "osu.Game.Skinning.SkinnableSprite, osu.Game, Version=2026.1223.1.0, Culture=neutral, PublicKeyToken=null",
+        "Position": {
+          "x": 15.088409,
+          "y": 65.55333
+        },
+        "Rotation": 0.0,
+        "Scale": {
+          "x": 0.50925076,
+          "y": 0.50925076
+        },
+        "Width": null,
+        "Height": null,
+        "Anchor": 20,
+        "Origin": 20,
+        "UsesFixedAnchor": false,
+        "Settings": {
+          "sprite_name": "comboburst-fruits-0.png",
+          "opacity": 1.0
+        },
+        "Children": []
+      }
+    ]
+  }
+}

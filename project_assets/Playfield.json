@@ -1,0 +1,59 @@
+{
+  "Version": 1,
+  "DrawableInfo": {
+    "fruits": [],
+    "osu": [
+      {
+        "Type": "osu.Game.Rulesets.Osu.HUD.AimErrorMeter, osu.Game.Rulesets.Osu, Version=2026.1223.1.0, Culture=neutral, PublicKeyToken=null",
+        "Position": {
+          "x": -205.65182,
+          "y": 196.3191
+        },
+        "Rotation": 0.0,
+        "Scale": {
+          "x": 1.5308899,
+          "y": 1.5308899
+        },
+        "Width": null,
+        "Height": null,
+        "Anchor": 9,
+        "Origin": 9,
+        "UsesFixedAnchor": false,
+        "Settings": {
+          "hit_marker_size": 7.0,
+          "hit_marker_style": 0,
+          "average_marker_size": 12.0,
+          "average_marker_style": 1,
+          "position_display_style": 0
+        },
+        "Children": []
+      },
+      {
+        "Type": "osu.Game.Screens.Play.HUD.HitErrorMeters.BarHitErrorMeter, osu.Game, Version=2026.1223.1.0, Culture=neutral, PublicKeyToken=null",
+        "Position": {
+          "x": -0.72058105,
+          "y": -3.2559662
+        },
+        "Rotation": 90.0,
+        "Scale": {
+          "x": 1.5133988,
+          "y": 1.5133988
+        },
+        "Width": null,
+        "Height": null,
+        "Anchor": 20,
+        "Origin": 34,
+        "UsesFixedAnchor": false,
+        "Settings": {
+          "judgement_line_thickness": 4.0,
+          "colour_bar_visibility": true,
+          "show_moving_average": true,
+          "centre_marker_style": 1,
+          "label_style": 1
+        },
+        "Children": []
+      }
+    ],
+    "mania": []
+  }
+}
